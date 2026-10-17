@@ -1,6 +1,6 @@
 ## home
-ir a [text](home)
+ [ir a home](home)
 ## about
-ir a [text](about)
+ [ir a about](about)
 ## contacto
-ir a [text](contacto)
+ [ir a contacto](contacto)
